@@ -1,0 +1,35 @@
+[
+  {
+    "year": "2025-2026",
+    "officers": [
+      { "role": "President", "nameEn": "Jinsam Byun", "nameKo": "변진삼", "major": "Business Management", "photo": "/officers/2025-2026/president.jpg" },
+      { "role": "Vice President", "nameEn": "Minjae Seo", "nameKo": "서민재", "major": "Animal Science", "photo": "/officers/2025-2026/vice_president.jpg" },
+      { "role": "Treasurer", "nameEn": "Jongmin Lee", "nameKo": "이종민", "major": "Software Engineering", "photo": "/officers/2025-2026/treasurer.jpg" },
+      { "role": "Technician", "nameEn": "Jiseok Ryu", "nameKo": "류지석", "major": "Computer Engineering", "photo": "/officers/2025-2026/technician.jpg" },
+      { "role": "Insight Analyst", "nameEn": "Heeryun Cho", "nameKo": "조희륜", "major": "Mathematics", "photo": "/officers/2025-2026/insight_analyst.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/data_coordinator.jpg" },
+      { "role": "Mento", "nameEn": "HyeokJae Lee", "nameKo": "이혁재", "major": "Aerospace Engineering", "photo": "/officers/2025-2026/mento.jpg" },
+      { "role": "Adviser", "nameEn": "Sunghan Lee", "nameKo": "이승환", "major": "—", "photo": null }
+    ]
+  },
+  {
+    "year": "2024-2025",
+    "officers": [
+      { "role": "President", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" }
+    ]
+  },
+  {
+    "year": "2023-2024",
+    "officers": [
+      { "role": "President", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" },
+      { "role": "Data Coordinator", "nameEn": "Kiwan Jeon", "nameKo": "전기완", "major": "Data Science", "photo": "/officers/2025-2026/kiwan.jpg" }
+    ]
+  }
+]
